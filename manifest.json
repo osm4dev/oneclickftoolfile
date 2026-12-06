@@ -1,0 +1,509 @@
+{
+    "schemaVersion":  1,
+    "generatedAt":  "2026-12-06T02:19:26Z",
+    "baseUrl":  "https://raw.githubusercontent.com/osm4dev/oneclickftoolfile/main",
+    "mirrors":  [
+
+                ],
+    "packages":  [
+                     {
+                         "id":  "core_tools",
+                         "name":  "Core CLI Tools (Tools/)",
+                         "files":  [
+                                       {
+                                           "path":  "Tools/7z.exe",
+                                           "size":  557056,
+                                           "sha256":  "8cebb25e240db3b6986fcaed6bc0b900fa09dad763a56fb71273529266c5c525"
+                                       },
+                                       {
+                                           "path":  "Tools/aapt2.exe",
+                                           "size":  3897688,
+                                           "sha256":  "fb89f3b5406a5fa3a0849b057063c4205d0774c7f363d055048e35313e070b79"
+                                       },
+                                       {
+                                           "path":  "Tools/adb.exe",
+                                           "size":  2644992,
+                                           "sha256":  "ae5a372e7258332a60d9a0317f1e844fda3b88ddd0860bd231005e31d74482db"
+                                       },
+                                       {
+                                           "path":  "Tools/AdbWinApi.dll",
+                                           "size":  97792,
+                                           "sha256":  "d60103a5e99bc9888f786ee916f5d6e45493c3247972cb053833803de7e95cf9"
+                                       },
+                                       {
+                                           "path":  "Tools/AdbWinUsbApi.dll",
+                                           "size":  62976,
+                                           "sha256":  "25207c506d29c4e8dceb61b4bd50e8669ba26012988a43fbf26a890b1e60fc97"
+                                       },
+                                       {
+                                           "path":  "Tools/fastboot.exe",
+                                           "size":  1632768,
+                                           "sha256":  "b19c076410f644525569aa066cfca99d3d0647c5f41898ee178c906222648fe2"
+                                       }
+                                   ],
+                         "description":  "Essential ADB, Fastboot, 7-Zip, and AAPT2 binaries.",
+                         "essential":  true,
+                         "version":  "1.0"
+                     },
+                     {
+                         "id":  "core_data",
+                         "name":  "Core Data (data/)",
+                         "files":  [
+                                       {
+                                           "path":  "data/assist.oc",
+                                           "size":  2117456,
+                                           "sha256":  "6c2bcdf764d24fb6044f1c5fc3746a831ebc123246193bd04c65e3237842a3b1"
+                                       },
+                                       {
+                                           "path":  "data/kgoct.oc",
+                                           "size":  3452896,
+                                           "sha256":  "d2f2cb03a7bc4b941c5de8cf2dab80b1ea16f4eceddf4460241a868b25b177f0"
+                                       },
+                                       {
+                                           "path":  "data/octara.oc",
+                                           "size":  3378992,
+                                           "sha256":  "7071e664ab4d864651381c993b0332f86aee15a8debc0a15cc110f82e9e82435"
+                                       }
+                                   ],
+                         "description":  "Essential encrypted data resources (excluding qc.oct).",
+                         "essential":  true,
+                         "version":  "1.0"
+                     },
+                     {
+                         "id":  "core_apks",
+                         "name":  "Helper APKs (Tools/)",
+                         "files":  [
+                                       {
+                                           "path":  "Tools/1.apk",
+                                           "size":  3442426,
+                                           "sha256":  "a05832ce3716afb1fcccf46f348006d2a296ca777e1ff3d223797dc74d06b31f"
+                                       },
+                                       {
+                                           "path":  "Tools/2.apk",
+                                           "size":  26918991,
+                                           "sha256":  "fdccb4e4b59ca5565f6768ca85e3cdba16a614a0fa211fddcab8c34bbf02e929"
+                                       },
+                                       {
+                                           "path":  "Tools/3.apk",
+                                           "size":  7242395,
+                                           "sha256":  "df0b969ac1e96617d60c7527c2c607c494fbd1930daaa9e4c523e5cbe59900f5"
+                                       },
+                                       {
+                                           "path":  "Tools/4.apk",
+                                           "size":  954810,
+                                           "sha256":  "fd33a7e13bb0fcd4651ca0c92dc514c7c328beea2107f38e4f1319eeb168c351"
+                                       },
+                                       {
+                                           "path":  "Tools/8.apk",
+                                           "size":  3902559,
+                                           "sha256":  "27528281ec04ddf76b6fb399044ee0a4b492db18b7104891051ea3ab195d98ec"
+                                       }
+                                   ],
+                         "description":  "Helper APKs used by Arabic, Theme, and Service operations.",
+                         "essential":  false,
+                         "version":  "1.0"
+                     },
+                     {
+                         "id":  "qualcomm_db",
+                         "name":  "Qualcomm Database (qc.oct)",
+                         "files":  [
+                                       {
+                                           "path":  "data/qc.oct",
+                                           "size":  104019312,
+                                           "sha256":  "2716b6e91d85112e878169d7f6297c80199286243a7d7e56cbac71149cd1da87",
+                                           "url":  "https://github.com/osm4dev/oneclickftoolfile/releases/download/v1.0/qc.oct"
+                                       }
+                                   ],
+                         "description":  "Qualcomm EDL/Loader database used in Qualcomm tab.",
+                         "essential":  false,
+                         "version":  "1.0"
+                     },
+                     {
+                         "id":  "motorola_pack",
+                         "name":  "Motorola Pack (moto/)",
+                         "files":  [
+                                       {
+                                           "path":  "moto/3G/XT1765.oc",
+                                           "size":  138816,
+                                           "sha256":  "11d2e0014683b9cff191469374d79179abd115b4e387935b975c9db56fb1050e"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT1921-8.oc",
+                                           "size":  207616,
+                                           "sha256":  "2fb3a61ec548b8eb50600c9287485878d9f82ffc528b63cb0ca5ca3e4e4b10f4"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT1922.oc",
+                                           "size":  159008,
+                                           "sha256":  "c400f4a0754aed4e31fae8b295799fc54dd5ff41b3149f10f242295f19f44cbb"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT1952.oc",
+                                           "size":  638352,
+                                           "sha256":  "39013b34d7708d5aff68c9ec72de4cd68167dc8036c542817bd744c3198ce53b"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT1955.oc",
+                                           "size":  611360,
+                                           "sha256":  "5ee257f037b0d8337b7c85b3436e401116f8bd8f2d66ef76acbc04272e623e27"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT1962.oc",
+                                           "size":  1663808,
+                                           "sha256":  "fae50daf8bbf5db78ace18429c0464bb247d6dccdfa7b37b397dea6f905ad8f7"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2005.oc",
+                                           "size":  260752,
+                                           "sha256":  "bccf112424a845b4e3521a18fbba8b3ffc9b3ae4b5e32bae488d70c8bcd975d0"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2041.oc",
+                                           "size":  852240,
+                                           "sha256":  "b4978515b4493437ada7007ecd0ec757b79f792a32b86616fcba25db26fb1f5e"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2043.oc",
+                                           "size":  885392,
+                                           "sha256":  "2df1a2c8fa4f0025d016abe886bb5d524384f3980fd6f2ceacc0548d51a84522"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2045.oc",
+                                           "size":  723248,
+                                           "sha256":  "965af86242c74c7f0937dd418b30278c7236692218b2a04f2443e44fed7f8212"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2052.oc",
+                                           "size":  309648,
+                                           "sha256":  "df7c66e7610e4950737311a773ee22ecb16bb83db5267a8323f521b108be65b3"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2052DL.oc",
+                                           "size":  3821568,
+                                           "sha256":  "337dd3b207680d090291f29027a3f88984b2a4e1b0a2abef997f2e726b3a182e"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2093.oc",
+                                           "size":  469648,
+                                           "sha256":  "9aa6bf2def59f7689ec2651eb26024f03d4781a2c685268d9d40b5d049d59663"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2093DL.oc",
+                                           "size":  469648,
+                                           "sha256":  "dc0dc1767430916a1b8051ca97a065c8134390905f4b891fd7a3c213a66ea5cd"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2113DL.oc",
+                                           "size":  5526224,
+                                           "sha256":  "dd838a8205c7d6672cd60439d693b1f2ab7b4b2f3e3ff7427d7ebf2cc0987279"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2115DL.oc",
+                                           "size":  383424,
+                                           "sha256":  "ad776a133de1d2c15a1a58fb1e5d129a77f34199e98d17e3750c42438738390e"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2117.oc",
+                                           "size":  240656,
+                                           "sha256":  "72437643266bf39ddc894ab2f21176ec23c4428176d209cbeae64ad4beb2dc8a"
+                                       },
+                                       {
+                                           "path":  "moto/3G/XT2131.oc",
+                                           "size":  5640688,
+                                           "sha256":  "8ca66713217ed22af2a2cbb105299cbe1b5f6b64ad9840a82e7ebc00ce7a80ba"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2075.oc",
+                                           "size":  4285072,
+                                           "sha256":  "840f153e800b500040efe8e19dd84dec812c12200bb8d9688d9617cbaeef4eb3"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2113.oc",
+                                           "size":  6476784,
+                                           "sha256":  "e533af5eb272d401a7178b0308562dabf6b055971ab6c1db145ccab4aa41e276"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2115.oc",
+                                           "size":  381680,
+                                           "sha256":  "3bba04f60a7980607bb2fee6492125c76ae0f189ee89240f5c7d916642255ad0"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2117-3PP.oc",
+                                           "size":  243328,
+                                           "sha256":  "8a0c48dc6ac9f18cc8a87b4778fa3e67f3f9c84c7003c4b5ec05ca7ea9c08bf5"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2117-4.oc",
+                                           "size":  243744,
+                                           "sha256":  "e1dae75180b0202ddad5fdaccb62d277943203af70505e967ee2466b52e7794f"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2117.oc",
+                                           "size":  242416,
+                                           "sha256":  "79153af6d90603cbe6dc8087417bd6098939e839f04b51a3866515a29fda2463"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2131.oc",
+                                           "size":  5674368,
+                                           "sha256":  "d60068a044b1fbd960e224b3576a2a56a5773648da5e94f11aaa3d54d83bc3cd"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2131DL.oc",
+                                           "size":  5641792,
+                                           "sha256":  "18b906e15612c29fadb44ff7b78d8d314f018f9bb9f79e4c9369e9011d374ae2"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2141-1.oc",
+                                           "size":  5228144,
+                                           "sha256":  "7b35006d8c892e371a6f7aa0de7c3d99cd21391270fe28a41ef47a79fee728df"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2141-2.oc",
+                                           "size":  5228144,
+                                           "sha256":  "d5bfd7812b095116e9b44e24b323526efab39ace4fada436987790e9e1c1426f"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2201-3.oc",
+                                           "size":  25350528,
+                                           "sha256":  "809dcf708a1aba71484159e7e03ac034eafefe49fbe5fa76e26a35cc9a894130"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2203-1.oc",
+                                           "size":  2453392,
+                                           "sha256":  "7f80d03fdf80e59a4f0c3799174439648dc9bfe6a1a8029dd3bd9f78a10050a2"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2215-4.oc",
+                                           "size":  3145504,
+                                           "sha256":  "c484c7f843a071d87064cf80c9dba24430b449f7b2b81dd38159487cf702a1f4"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2215.oc",
+                                           "size":  3256656,
+                                           "sha256":  "caa2d760cf4b8fa41145a8f6a1a5ad4895f3e8eb0040f265ffac488d51db800a"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2221.oc",
+                                           "size":  629536,
+                                           "sha256":  "6038e1ec7831b0cdac39b49b5e71bf7843863852ebe4777428e1350b26934cbb"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2235.oc",
+                                           "size":  934784,
+                                           "sha256":  "df021e102be9166ad773796bb1ea29fb436fff3d74e2966271702400bdf99997"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2301-1.oc",
+                                           "size":  18087136,
+                                           "sha256":  "48b96842f6eb677776cf530d9328cfc4156a492012be49b6ca115da2c1fdbe2a"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2313.oc",
+                                           "size":  2128000,
+                                           "sha256":  "1accdbfe99fc4dbf2c43ca2226cd65f014c6c109b155a7ffe1d4e087e34ef391"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2315-1.oc",
+                                           "size":  10365232,
+                                           "sha256":  "2628e23548b1f1974ab05a0e19c8a48d168d9fafb130298a83316727a26954a8"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2315-4.oc",
+                                           "size":  10365232,
+                                           "sha256":  "70e2f623328ddcc86be1149a48581666f753c8433101a2bc03341fb6ccbfbfcc"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2315-5.oc",
+                                           "size":  10365232,
+                                           "sha256":  "2473d618450f93ecb82eb490c01ee098dbd5ad1985803e95e3121b9edb1d771c"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2321.oc",
+                                           "size":  12138688,
+                                           "sha256":  "93a0ec2b112a6fdb35bbfeba2d15fc808f1ea892c48a25e411c8ed4f32f86012"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2323-2.oc",
+                                           "size":  18432320,
+                                           "sha256":  "28c8bea2a4d886e6cb359fc107be5f24961a04bfdaaa023da39306bb9a4a7cc7"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2323.oc",
+                                           "size":  18159632,
+                                           "sha256":  "6b75304894e18c7f15f4f2784549cdb0dcdf99d26d57e248be5ef1facfc7a179"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2413.oc",
+                                           "size":  900832,
+                                           "sha256":  "a06c8172d7379ebe86c7375ec6d218ed31ddddee369beaf4de11544349a2d116"
+                                       },
+                                       {
+                                           "path":  "moto/VOLTE/XT2419.oc",
+                                           "size":  5623040,
+                                           "sha256":  "f88ac305f9160ac40f8e4dfe788c6a23fd906922c762a38a42650f0422248412"
+                                       }
+                                   ],
+                         "description":  "Motorola VoLTE, 3G, and model resources.",
+                         "essential":  false,
+                         "version":  "1.0"
+                     },
+                     {
+                         "id":  "apps_library",
+                         "name":  "Apps Library (Apk/)",
+                         "files":  [
+                                       {
+                                           "path":  "Apk/CPUZ.apk",
+                                           "size":  2398480,
+                                           "sha256":  "be3ad35911ff13da222e99b17ccb0cd6328624e9c5fa92e4a66e0348f244f57e"
+                                       },
+                                       {
+                                           "path":  "Apk/ES.apk",
+                                           "size":  5644538,
+                                           "sha256":  "6f24f24b26dcbbc8372396e703d03f90c0763dbffba9f07f89eab5ccb8fad277"
+                                       },
+                                       {
+                                           "path":  "Apk/explorer.apk",
+                                           "size":  7077582,
+                                           "sha256":  "e97e15dbb80010102dac7698fe06e0385ff5d07ad581786e9c140153451ae1b2"
+                                       },
+                                       {
+                                           "path":  "Apk/Factory.apk",
+                                           "size":  354888,
+                                           "sha256":  "ecd390c02c5eee1e05ba029344cc0dcb28d1c45271fffde5c04fd3cc31ae6a96"
+                                       },
+                                       {
+                                           "path":  "Apk/File.apk",
+                                           "size":  8091632,
+                                           "sha256":  "7b727316b8be7d0a203838ba3e921aef7e50cf3d58857585d89c3d94bf68ec44"
+                                       },
+                                       {
+                                           "path":  "Apk/idone.apk",
+                                           "size":  1784009,
+                                           "sha256":  "2ead2db34a0e98615f4fcfad66f53cb715abd9fbbf648dd2166e62839007458c"
+                                       },
+                                       {
+                                           "path":  "Apk/Keyboard.apk",
+                                           "size":  31297046,
+                                           "sha256":  "08a2f01c234500b99537899e0270cd9d9c5decffc29a778bfe05e176afcac561"
+                                       },
+                                       {
+                                           "path":  "Apk/Kingroot.apk",
+                                           "size":  15080389,
+                                           "sha256":  "1d0b0dd1a46dbdf049da726dd76a46f58e79c856a6951661cc9541e2f7135592"
+                                       },
+                                       {
+                                           "path":  "Apk/Languge.apk",
+                                           "size":  818211,
+                                           "sha256":  "1be007a8930bea5f3b4f1ddf1253c91f8dd19651d70799ee229d5ce2701da020"
+                                       },
+                                       {
+                                           "path":  "Apk/LGHIDDEN.apk",
+                                           "size":  16262,
+                                           "sha256":  "3fb11b120a20dce37d4a945bdd6448f98fc435bc23b2c6c3236fca62c7829c81"
+                                       },
+                                       {
+                                           "path":  "Apk/Magisk.apk",
+                                           "size":  12526383,
+                                           "sha256":  "543a96fe26c012d99baf3a3aa5a97b80508d67cc641af7c12ce9f7b226b2b889"
+                                       },
+                                       {
+                                           "path":  "Apk/Massage.apk",
+                                           "size":  18554723,
+                                           "sha256":  "f5b15bf4829f4a9fdd1429df41e518a82722b5dddd151ad05a3990040caf8b14"
+                                       },
+                                       {
+                                           "path":  "Apk/MenuB.apk",
+                                           "size":  4387646,
+                                           "sha256":  "e865aefe06f43c7391b6e540049493a9d70b958be2892c060d59e8ab9acc0ba5"
+                                       },
+                                       {
+                                           "path":  "Apk/Mood.apk",
+                                           "size":  35341654,
+                                           "sha256":  "27d6d9e4f7da7b1c38962a73ba34f67bbae947455cd3afc39783bae38aec0868"
+                                       },
+                                       {
+                                           "path":  "Apk/Navigation_11.apk",
+                                           "size":  7410321,
+                                           "sha256":  "37636e551154086e21b5bd9ae02ff88591d95a995b3a608fb01507f7cfeaa360"
+                                       },
+                                       {
+                                           "path":  "Apk/net.apk",
+                                           "size":  1315007,
+                                           "sha256":  "f6dc89c8e2ab7be53d71524442e313c2c274ac782fac553f7243395fccdf2bbb"
+                                       },
+                                       {
+                                           "path":  "Apk/Phone.apk",
+                                           "size":  21329699,
+                                           "sha256":  "528cf59a8fc929cf3a3cd19798a7320d11639cf4507ac66de39ee8913764e180"
+                                       },
+                                       {
+                                           "path":  "Apk/QuickShortcutMaker.apk",
+                                           "size":  2115037,
+                                           "sha256":  "b4d2483bfd54ef65e0ed1745e816b507f9cfba660b5faadbf9803bb7062cff39"
+                                       },
+                                       {
+                                           "path":  "Apk/Quran.apk",
+                                           "size":  50210867,
+                                           "sha256":  "e07b797e7f5f615de6876c520657f1e0bccc8847e55a271908d950354d3dc14b"
+                                       },
+                                       {
+                                           "path":  "Apk/root-file.apk",
+                                           "size":  2430882,
+                                           "sha256":  "4fedc1de55a8460365005fc234f5d037ed92e80b581df07069aeb02104dfd395"
+                                       },
+                                       {
+                                           "path":  "Apk/setEdit.apk",
+                                           "size":  112593,
+                                           "sha256":  "5a9255bea91617a45dbbb4480ad9a79a6b085323940f97b5791849414dccfd59"
+                                       },
+                                       {
+                                           "path":  "Apk/shortcut.apk",
+                                           "size":  1442089,
+                                           "sha256":  "9864e2a532c9315b9562301012e330e1df4cf055fd4f102330d2ebf37cc379e4"
+                                       },
+                                       {
+                                           "path":  "Apk/Simple.apk",
+                                           "size":  2435803,
+                                           "sha256":  "835577107e2bed8da0f537dd2fda602125c8b17285aa5e408821f7b93e4eb875"
+                                       },
+                                       {
+                                           "path":  "Apk/Test.apk",
+                                           "size":  15234714,
+                                           "sha256":  "b3c02d1c3e761103e9f7300f73d476b275853ace20cf3d565bdb1851c411a420"
+                                       },
+                                       {
+                                           "path":  "Apk/work.apk",
+                                           "size":  14708,
+                                           "sha256":  "ff0a70197ed15eeb740f8be6c857cf48410f0901ea5a32a966d1f9f7f3b97eb9"
+                                       },
+                                       {
+                                           "path":  "Apk/ZenUI.apk",
+                                           "size":  24514771,
+                                           "sha256":  "4ad3b7f0c26166ca2ce43a3b896d49a3023f1f5143a953a99a91476bdba9bb37"
+                                       }
+                                   ],
+                         "description":  "Optional Android APK library for direct installation.",
+                         "essential":  false,
+                         "version":  "1.0"
+                     },
+                     {
+                         "id":  "rtfile_pack",
+                         "name":  "Root / Arabic Pack (rtfile/)",
+                         "files":  [
+                                       {
+                                           "path":  "rtfile/1.apk",
+                                           "size":  84071,
+                                           "sha256":  "9e193ffdaada8577e14a04fb19403256b3fa4991fae1331c7956e083c098a7b1"
+                                       },
+                                       {
+                                           "path":  "rtfile/2.apk",
+                                           "size":  7607475,
+                                           "sha256":  "761dffad54ae080a4977971db7b04e2fc65c2d9b5e2336accca4a85661290a69"
+                                       }
+                                   ],
+                         "description":  "APK resources used by Root/Arabic operations.",
+                         "essential":  false,
+                         "version":  "1.0"
+                     }
+                 ]
+}
