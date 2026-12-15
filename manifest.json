@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-12-06T03:17:10Z",
+    "generatedAt":  "2026-12-15T00:11:29Z",
     "baseUrl":  "https://raw.githubusercontent.com/osm4dev/oneclickftoolfile/main",
     "mirrors":  [
 
@@ -50,6 +50,16 @@
                          "name":  "Core Data (data/)",
                          "files":  [
                                        {
+                                           "path":  "data/apple_devices_cache.json",
+                                           "size":  60286,
+                                           "sha256":  "dfe3621d8fd68a521c514dd5ec10df36d335c8c62487003dafa6783e704e6d18"
+                                       },
+                                       {
+                                           "path":  "data/apple_downloads.json",
+                                           "size":  4,
+                                           "sha256":  "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
+                                       },
+                                       {
                                            "path":  "data/assist.oc",
                                            "size":  2117456,
                                            "sha256":  "6c2bcdf764d24fb6044f1c5fc3746a831ebc123246193bd04c65e3237842a3b1"
@@ -63,6 +73,26 @@
                                            "path":  "data/octara.oc",
                                            "size":  3378992,
                                            "sha256":  "7071e664ab4d864651381c993b0332f86aee15a8debc0a15cc110f82e9e82435"
+                                       },
+                                       {
+                                           "path":  "data/oplus_devices_cache.json",
+                                           "size":  347988,
+                                           "sha256":  "1f934cba01cb9a6cb536db051013850ebfe78e1102b3ea8b57124f881129b6c8"
+                                       },
+                                       {
+                                           "path":  "data/oplus_downloads.json",
+                                           "size":  4,
+                                           "sha256":  "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
+                                       },
+                                       {
+                                           "path":  "data/xiaomi_downloads.json",
+                                           "size":  4,
+                                           "sha256":  "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
+                                       },
+                                       {
+                                           "path":  "data/xiaomi_official_db.yml",
+                                           "size":  1050902,
+                                           "sha256":  "729e729e8c89f9f3330e91f9c23b4346c59d5954e02490906dda9337d9a6e8ce"
                                        }
                                    ],
                          "description":  "Essential encrypted data resources (excluding qc.oct).",
@@ -92,14 +122,24 @@
                                            "path":  "Tools/4.apk",
                                            "size":  954810,
                                            "sha256":  "fd33a7e13bb0fcd4651ca0c92dc514c7c328beea2107f38e4f1319eeb168c351"
-                                       },
-                                       {
-                                           "path":  "Tools/8.apk",
-                                           "size":  3902559,
-                                           "sha256":  "27528281ec04ddf76b6fb399044ee0a4b492db18b7104891051ea3ab195d98ec"
                                        }
                                    ],
                          "description":  "Helper APKs used by Arabic, Theme, and Service operations.",
+                         "essential":  false,
+                         "version":  "1.0"
+                     },
+                     {
+                         "id":  "qualcomm_db",
+                         "name":  "Qualcomm Database (qc.oct)",
+                         "files":  [
+                                       {
+                                           "path":  "data/qc.oct",
+                                           "size":  104019312,
+                                           "sha256":  "2716b6e91d85112e878169d7f6297c80199286243a7d7e56cbac71149cd1da87",
+                                           "url":  "https://github.com/osm4dev/oneclickftoolfile/releases/download/v1.0/qc.oct"
+                                       }
+                                   ],
+                         "description":  "Qualcomm EDL/Loader database used in Qualcomm tab.",
                          "essential":  false,
                          "version":  "1.0"
                      },
@@ -487,6 +527,405 @@
                                        }
                                    ],
                          "description":  "APK resources used by Root/Arabic operations.",
+                         "essential":  false,
+                         "version":  "1.0"
+                     },
+                     {
+                         "id":  "apple_pack",
+                         "name":  "Apple iOS CLI Pack (Tools/apfile/)",
+                         "files":  [
+                                       {
+                                           "path":  "Tools/apfile/bz2.dll",
+                                           "size":  75264,
+                                           "sha256":  "d1de667597c11ca5760d3baaa758aaf08ccf6fb2b1e5bae2eace7659337af789"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/getopt.dll",
+                                           "size":  19968,
+                                           "sha256":  "f36763d439aa23ddf110f1a841acd4b0196ae7228db07089cea0d62629b863bb"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/iconv-2.dll",
+                                           "size":  1021440,
+                                           "sha256":  "e8a4a09fd639b87927b83d14fe2485a03fe3ecc813c24ee8bdd2b12fa3e425bf"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/ideviceactivation.dll",
+                                           "size":  27648,
+                                           "sha256":  "775174be149419cf203e243220ae44e0e671277f32d4aaabd39bb261e05aa8f8"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/ideviceactivation.exe",
+                                           "size":  21504,
+                                           "sha256":  "ba8fc9ebcf87d846f7863f102d63f96b040e542c70f718b85ad2072305ab884c"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicebackup.exe",
+                                           "size":  37888,
+                                           "sha256":  "ad9877928aac24ab4df9c82a81f4283ecde1b03fed6689d9fc0d8cd22ef10218"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicebackup2.exe",
+                                           "size":  56832,
+                                           "sha256":  "bbbacc24f16017db0b64b0e2b0589dd69fbc30cc09c755b70eab6de3826bb137"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicecrashreport.exe",
+                                           "size":  19968,
+                                           "sha256":  "afa90df8ab17d7987b2fb07f7a8b287507c730928fe291ae337c27ad6895ef64"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicedate.exe",
+                                           "size":  15360,
+                                           "sha256":  "0f029f038ae149036b2737248b85b997418ef5a803fde61a655d7e174166025d"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicedebug.exe",
+                                           "size":  20480,
+                                           "sha256":  "39747eaf92947aa7d24adfc1333f0fecbddfe0ab2cd92e3442fcef43c1a0d969"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicedebugserverproxy.exe",
+                                           "size":  18432,
+                                           "sha256":  "baefabca47957cb6d343349d8aa41b2a68c116909b18a3c611ae94326767155d"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicediagnostics.exe",
+                                           "size":  16896,
+                                           "sha256":  "5ed6cc92c90f3fc55bfc0ae6a9c902df6888b5dc1ae9700366e5bb799fd3fb0d"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/ideviceenterrecovery.exe",
+                                           "size":  12800,
+                                           "sha256":  "a36f5ee1e85cd37420e2f6e512dd727028bc61b3dd8b9ac4c1925dbd9c223094"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/ideviceimagemounter.exe",
+                                           "size":  22528,
+                                           "sha256":  "9f172273f672f0001ffd3c1e03ad4bc7ca22a71e3db50ee2255ec8a99c62359a"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/ideviceinfo.exe",
+                                           "size":  19456,
+                                           "sha256":  "e96550b23db37e036af5196d639634467cd1fc5efafe467cb137f16df6755676"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/ideviceinstaller.exe",
+                                           "size":  35840,
+                                           "sha256":  "fd4f026cd9b0b8eecddd85d9f2fec8d132ea01f176a32f927e929a0260f84db6"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicename.exe",
+                                           "size":  13824,
+                                           "sha256":  "c09fdbeb8ad6c81728e72214d0926a76190f287ca445609dc34ecea7a3b553ee"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicenotificationproxy.exe",
+                                           "size":  14848,
+                                           "sha256":  "de6e9d8b74fe8a5670244b9b37f9dc0e4625b40fa5cfe129ae31f77f52110db8"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicepair.exe",
+                                           "size":  20480,
+                                           "sha256":  "4fdd02a5515df859d53f36b5085c4064180833b8616e655c9d60bda9f5576b8a"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/ideviceprovision.exe",
+                                           "size":  25600,
+                                           "sha256":  "34ce7573b4467add6fecdec83278e1d127eddc4dc3b71d260a5632f207564cfb"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore.exe",
+                                           "size":  198656,
+                                           "sha256":  "19bf46182cef6c665468372812b79c04292c82e0be8cf6d4aa07cf4ee373f7cf"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicescreenshot.exe",
+                                           "size":  15872,
+                                           "sha256":  "ab0d623ea0e3e496d330f72fa440645563b80abebecc28f2db735c314cf96198"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicesyslog.exe",
+                                           "size":  24064,
+                                           "sha256":  "549a9f848ddb61c5b395b5e823967261dc67a60cd47c432a6a5ab07ca3424b8a"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevice_id.exe",
+                                           "size":  13824,
+                                           "sha256":  "40ffeb86fd7f8636180bda37b9f3c5a17a42e9a3791a65afd0ae872ff952e515"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/imobiledevice-net-lighthouse.dll",
+                                           "size":  10752,
+                                           "sha256":  "4a9bce0575c2fc46cf12dc01e3e1eb0cb27dd09e7785b5fdb7572f368c964e83"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/imobiledevice.dll",
+                                           "size":  184320,
+                                           "sha256":  "7e4a42c84bc1f8fb5cf23a72090baa5e467d89981226ff6877218aff71200b19"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/ios_webkit_debug_proxy.exe",
+                                           "size":  95744,
+                                           "sha256":  "be19e0e21af718ab8f32ae9d27ee53b7874f93dd18f33fc1416da95295f1be56"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/iproxy.exe",
+                                           "size":  19968,
+                                           "sha256":  "a2e55773119f36725f9ff8a3ae00e7724e5c5e2b6254a5557f8caa5b3f710b86"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/irecovery.dll",
+                                           "size":  47104,
+                                           "sha256":  "279ad12a64f0add484df98723bfac3e5261fc748f23079ba2fc3753b2af97306"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/irecovery.exe",
+                                           "size":  20480,
+                                           "sha256":  "efa554254735e89c9d7626ded8dd739ae53bd97fe0f55763c8ac68512bc8ae49"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/libcrypto-1_1-x64.dll",
+                                           "size":  3470336,
+                                           "sha256":  "3f1bb0435a1765a98547553f0111c7f0f8fc26ce3e88ec517c0532952a320970"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/libcurl.dll",
+                                           "size":  488448,
+                                           "sha256":  "f20cc3046966f0bae39a1af164f1d8fed1801a31a583450b1adefe3014deeefa"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/libssl-1_1-x64.dll",
+                                           "size":  686592,
+                                           "sha256":  "47933a7710438c748c1d4996952f2da91a2188d5280c6057b760e9be12ad0f0b"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/libusb-1.0.dll",
+                                           "size":  166912,
+                                           "sha256":  "71934c68d8b9f7cee6db0cfe0c5f23e08571b9127dc51dfb07e3ca74200f6ea4"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/libusb0.dll",
+                                           "size":  85504,
+                                           "sha256":  "35dc5f39c7db74e8f769fc75aece2a842ba20962be853a35b40d05a283202fb6"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/libxml2.dll",
+                                           "size":  1445376,
+                                           "sha256":  "d33968eab7035ab6b4d44306b631958419c2f3fc1db97ae768e5c25b95ba7602"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/lzma.dll",
+                                           "size":  154624,
+                                           "sha256":  "d809f75f16c8ceeb343ccc9398f9da74c02bdab270867f747f2372f048b13c25"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/pcre.dll",
+                                           "size":  395264,
+                                           "sha256":  "39c87232f7512e76feb6e42376db00626e237628d5c88a492d088613478a8e12"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/pcreposix.dll",
+                                           "size":  12800,
+                                           "sha256":  "299ac749bda81aa93985141203f603ac880d3fc9f0d8a84e5597a020c24f5353"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/plist.dll",
+                                           "size":  64512,
+                                           "sha256":  "f4921856d858124e6ebddb9c71aaf03182009690d8140c0eb1b54087e4109010"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/plistutil.exe",
+                                           "size":  14848,
+                                           "sha256":  "801e23c06ffd41f929bf1db1f21ae360ff33e50d37e52d57dc64e4b6276eb9d6"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/plist_cmp.exe",
+                                           "size":  12288,
+                                           "sha256":  "d97b91f16090378a39eea057b9ccd4176d0c709b75f6392cad4d1c9ee9f48bae"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/plist_test.exe",
+                                           "size":  12288,
+                                           "sha256":  "7a939d46a658f7bd571804edbe4720664c19ebd081008f6d7ae00db46cf76713"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/pthreadVC3.dll",
+                                           "size":  103424,
+                                           "sha256":  "d3e4e6ca4bd83ca057e874b2c15947b21a90e11600290e61908ef0c73c236712"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/readline.dll",
+                                           "size":  174080,
+                                           "sha256":  "8c3fff60ab4ee2458bcc2ed9638985f6af1a99c061cb60daca3e9a781b7b35ad"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/usbmuxd.dll",
+                                           "size":  40448,
+                                           "sha256":  "349a3d0c855aa6592a581d3161ada03a67527738a38e6c5805f5492bec81ff75"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/usbmuxd.exe",
+                                           "size":  70144,
+                                           "sha256":  "8b75ec8fd37bf59c1445d4b1b576b3092ce578d1ba478eb3b9d6f2cbf04aec9c"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/vcruntime140.dll",
+                                           "size":  87736,
+                                           "sha256":  "b989172491bcf631322d87d7b812fb5598b8fcdd1e2a30c119f5265080cd13b8"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/zip.dll",
+                                           "size":  103424,
+                                           "sha256":  "5d9cf87eb136e5699fef3df425607153b13efa24b726ea982a1a8f80eb124091"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/zlib1.dll",
+                                           "size":  86528,
+                                           "sha256":  "b45be7fa62570a92bdc0ab5b965b7e2b703b2551b0ab082b753281b9860dc31f"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/ca-bundle.crt",
+                                           "size":  219840,
+                                           "sha256":  "06ec254b1084db57ebf670b7ae1b113900711d7de6da5df93ad2091eb9303d32"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/ideviceactivation.exe",
+                                           "size":  1476281,
+                                           "sha256":  "dc631c18e90124a40a30bb133fc57a023bcbfd546f9448a9ed19aade0e55b189"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/idevicerestore.exe",
+                                           "size":  3278890,
+                                           "sha256":  "3153e3a015dc6571929391634670518fbfdef4787e848ae126124f4fff6c5a95"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libbrotlicommon.dll",
+                                           "size":  143397,
+                                           "sha256":  "62f363f6aac0d54ce7b115c0412b19e0fe5480f4e6fc1254f663b0ab6868e46f"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libbrotlidec.dll",
+                                           "size":  60412,
+                                           "sha256":  "7d6c0f954b6f2db1c1c5fd5904886ae055859a02ca31b6dde5f96f6b0259d23f"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libcrypto-3-x64.dll",
+                                           "size":  5070976,
+                                           "sha256":  "5736d5940cfadd7faa130d45f1906dd76e1c695efc768be462054fd1575da9b8"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libcurl-4.dll",
+                                           "size":  824263,
+                                           "sha256":  "11ec4b04f46fdc2d3212ff74e6b7acf62cf9bdeeac5d10d41b8ef3ed065b2287"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libiconv-2.dll",
+                                           "size":  1117178,
+                                           "sha256":  "55de11531dc0e566cb91f26e48d1301a161a4b8b24abed42304d711412368760"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libidn2-0.dll",
+                                           "size":  240955,
+                                           "sha256":  "9e25e0825f70d898f7c1e05e3ac227a3644fbbe771e5706512bdaf28f41fdc9a"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libintl-8.dll",
+                                           "size":  187145,
+                                           "sha256":  "e7839dbebff9fe5725eaf484b2374dcd0fd8df462e63f8ee70ab46ba81f672e9"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libnghttp2-14.dll",
+                                           "size":  211894,
+                                           "sha256":  "e981b9ffb78fbb0b58fb180584520541a3de629c584f49cadcabd51d2b662a4c"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libpsl-5.dll",
+                                           "size":  105304,
+                                           "sha256":  "e15bd0f8849ddf460c9bba9b29b75ad67735e3792bc406cb1b008b5dc9abbd2d"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libssh2-1.dll",
+                                           "size":  295582,
+                                           "sha256":  "c56acf7fb2a8ae926ee12c7c3985d3a2d53d6e55f0a9ff59dcbed4a8cd19eeb9"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libssl-3-x64.dll",
+                                           "size":  948419,
+                                           "sha256":  "771fd97e3c51d427433dac1f898c962ecb7ad5112860e8f30022cff8f1be5664"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libunistring-5.dll",
+                                           "size":  1989559,
+                                           "sha256":  "cd08541db31221a2e26238cd6a2bcd6a9ebb9a4c4205c09b1b2050fde409f284"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libxml2-16.dll",
+                                           "size":  1254972,
+                                           "sha256":  "4d805645b6582125e1ffe31a44b5ef06815a2774ab428b3251e4d29799c54462"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/libzstd.dll",
+                                           "size":  1165512,
+                                           "sha256":  "03fbbf1f2cb5e6be9a9b57dae4d9af403f831a13618eefd6ca8b1271c28a5b27"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/restore_1797202194.log",
+                                           "size":  292,
+                                           "sha256":  "9a2dc475aef80a7be26479426117618791852c15773d476c0848eaed764ace6c"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/restore_1797202324.log",
+                                           "size":  1453,
+                                           "sha256":  "a84a8a051175b8769b4160c7e64f1ad4f7ef44e4a585efa5ff8d2bb859ea194a"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/restore_1797203265.log",
+                                           "size":  12836,
+                                           "sha256":  "69f2a33733337edb27be22071d1ffa8b7d9466c0dd0da78317f258633f7d1a8e"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/restore_1797203486.log",
+                                           "size":  67707,
+                                           "sha256":  "8a7005379909419ca9a60843fceae44f904adfba28c43a4161b49d06e45a1d39"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/restore_1797204338.log",
+                                           "size":  12690,
+                                           "sha256":  "1aae00cd8276029dad8e3533d29e6c2719965815aad6998face8202b605ba284"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/restore_1797204683.log",
+                                           "size":  67738,
+                                           "sha256":  "6dbf2bbda8ac8584cfdaf653d0d47e5ab1d3140750f309d095feca2efff945f3"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/restore_1797206005.log",
+                                           "size":  42858,
+                                           "sha256":  "0c7bb99e0255710b6a17acd6cc0be2853f6d7449c66e9e97a21086fa7b4cd748"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/restore_1797206670.log",
+                                           "size":  67626,
+                                           "sha256":  "c9ec6ad08f1a3195ab75ae168af581fd6efb36025f52d1039885061eed7389c7"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/restore_1797208226.log",
+                                           "size":  67707,
+                                           "sha256":  "1fb13897f58106d4f987f07a58d36787647b02a0f489b5595cb6ac310859a6dd"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/restore_1797209397.log",
+                                           "size":  67738,
+                                           "sha256":  "3e7626181ba730eb1a9ac6bec918bcb35de69bd433ddc702998eb0d8641805de"
+                                       },
+                                       {
+                                           "path":  "Tools/apfile/idevicerestore/zlib1.dll",
+                                           "size":  120814,
+                                           "sha256":  "83ee0ff920144edb2c2f4ea10130f55443493290886985a63233fa2431e450f9"
+                                       }
+                                   ],
+                         "description":  "libimobiledevice, idevicerestore, irecovery, and usbmuxd tools for Apple iOS operations.",
                          "essential":  false,
                          "version":  "1.0"
                      }

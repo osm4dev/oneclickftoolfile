@@ -1,0 +1,21 @@
+01:52:04.373    <Info> idevicerestore 1.0.0-git-1e04e19 (libirecovery 1.4.0-git-d767ca5, libtatsu 1.1.1)
+01:52:04.666    <Info> Found device in Normal mode
+01:52:04.789    <Info> ECID: 5679080841150492
+01:52:04.789    <Info> Identified device as d84ap, iPhone16,2
+01:52:04.878    <Info> Device Product Version: 27.2.1
+01:52:04.878    <Info> Device Product Build: 24B156
+01:52:04.878    <Info> Extracting BuildManifest from IPSW
+01:52:04.898    <Info> IPSW Product Version: 27.2.1
+01:52:04.898    <Info> IPSW Product Build: 24B156 Major: 24
+01:52:04.939    <Info> Device supports Image4: true
+01:52:04.939    <Info> Variant: Customer Upgrade Install (IPSW)
+01:52:04.939    <Info> This restore will update the device without erasing user data.
+01:52:04.939    <Info> Checking IPSW for required components...
+01:52:04.959    <Info> All required components found in IPSW
+01:52:04.987    <Info> Checking if device requires stashbag...
+01:52:05.154    <Info> Device does not require stashbag.
+01:52:05.155    <Info> Getting ApNonce in Normal mode... 35 56 2d f6 22 1e 98 db c1 36 14 9d 3e 05 35 70 27 da dd d0 9a 70 fe 12 ea 3d c5 50 7e c5 13 1e
+01:52:05.262    <Info> Trying to fetch new SHSH blob
+01:52:05.263    <Info> Getting SepNonce in normal mode... 5f 0c 80 d5 ba 0c ff 68 c5 76 ee ef 92 05 17 54 10 94 4e 99
+01:52:40.790    <Info> ERROR: Unable to send TSS request
+01:52:40.792   <Error> Unable to get SHSH blobs for this device

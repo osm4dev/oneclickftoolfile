@@ -1,0 +1,3 @@
+01:49:54.451    <Info> idevicerestore 1.0.0-git-1e04e19 (libirecovery 1.4.0-git-d767ca5, libtatsu 1.1.1)
+01:49:54.468   <Error> zip_open: P:\27.2\iPhone16,2_27.2.1_24B156_Restore.ipsw: 35
+01:49:54.468   <Error> Firmware file P:\27.2\iPhone16,2_27.2.1_24B156_Restore.ipsw cannot be opened.
