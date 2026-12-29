@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-12-15T00:11:29Z",
+    "generatedAt":  "2026-12-29T22:10:33Z",
     "baseUrl":  "https://raw.githubusercontent.com/osm4dev/oneclickftoolfile/main",
     "mirrors":  [
 
@@ -50,19 +50,14 @@
                          "name":  "Core Data (data/)",
                          "files":  [
                                        {
-                                           "path":  "data/apple_devices_cache.json",
-                                           "size":  60286,
-                                           "sha256":  "dfe3621d8fd68a521c514dd5ec10df36d335c8c62487003dafa6783e704e6d18"
-                                       },
-                                       {
-                                           "path":  "data/apple_downloads.json",
-                                           "size":  4,
-                                           "sha256":  "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
-                                       },
-                                       {
                                            "path":  "data/assist.oc",
                                            "size":  2117456,
                                            "sha256":  "6c2bcdf764d24fb6044f1c5fc3746a831ebc123246193bd04c65e3237842a3b1"
+                                       },
+                                       {
+                                           "path":  "data/datafl",
+                                           "size":  34236960,
+                                           "sha256":  "1a8de3c495af315c7d20ffbecc7bf5d15ad679bacc675ea5dfd4f9c58cd89954"
                                        },
                                        {
                                            "path":  "data/kgoct.oc",
@@ -73,26 +68,6 @@
                                            "path":  "data/octara.oc",
                                            "size":  3378992,
                                            "sha256":  "7071e664ab4d864651381c993b0332f86aee15a8debc0a15cc110f82e9e82435"
-                                       },
-                                       {
-                                           "path":  "data/oplus_devices_cache.json",
-                                           "size":  347988,
-                                           "sha256":  "1f934cba01cb9a6cb536db051013850ebfe78e1102b3ea8b57124f881129b6c8"
-                                       },
-                                       {
-                                           "path":  "data/oplus_downloads.json",
-                                           "size":  4,
-                                           "sha256":  "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
-                                       },
-                                       {
-                                           "path":  "data/xiaomi_downloads.json",
-                                           "size":  4,
-                                           "sha256":  "3fbbd4c6d76130399b0c79cdf41758669224a91e05b7b216953f0c9728750865"
-                                       },
-                                       {
-                                           "path":  "data/xiaomi_official_db.yml",
-                                           "size":  1050902,
-                                           "sha256":  "729e729e8c89f9f3330e91f9c23b4346c59d5954e02490906dda9337d9a6e8ce"
                                        }
                                    ],
                          "description":  "Essential encrypted data resources (excluding qc.oct).",
