@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "generatedAt":  "2026-12-29T22:10:33Z",
+    "generatedAt":  "2026-12-31T20:22:38Z",
     "baseUrl":  "https://raw.githubusercontent.com/osm4dev/oneclickftoolfile/main",
     "mirrors":  [
 
@@ -58,6 +58,11 @@
                                            "path":  "data/datafl",
                                            "size":  34236960,
                                            "sha256":  "1a8de3c495af315c7d20ffbecc7bf5d15ad679bacc675ea5dfd4f9c58cd89954"
+                                       },
+                                       {
+                                           "path":  "data/datafl1",
+                                           "size":  7577760,
+                                           "sha256":  "dfcf94e05d3b251e7350ab949663dca31983f88389353612cd577110a93b6d19"
                                        },
                                        {
                                            "path":  "data/kgoct.oc",
